@@ -13,7 +13,7 @@ The key insights and recommendations focus on the following areas.
 4. Weighted Discount –Identify what group of discounts sees impact on total orders, sales, AOV and healthy margins.
 
 Targeted SQL queries regarding various business questions can be found here [Deep_Analysis](01_Deep_Analysis.sql).
-An interactive Tableau dashboard used to report and explore discount trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/DiscountIsATrap/ExecutiveSummary3).
+An interactive Tableau dashboard used to report and explore discount trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/DiscountsAbove30RaiseOrderValuebutDestroyProfitMargins/finaldash).
 
 # Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram)
 Caze Retail database structure as seen below consists of four tables - 
